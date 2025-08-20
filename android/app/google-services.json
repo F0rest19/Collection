@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1068753039873",
+    "firebase_url": "https://toys-collection-ad9af-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "toys-collection-ad9af",
+    "storage_bucket": "toys-collection-ad9af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068753039873:android:9c4398b7ceb491808a4600",
+        "android_client_info": {
+          "package_name": "com.example.collection_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1068753039873-okjome2r8qp0f75ki6leqq86je2alcok.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRSXwF6druXWJwok0UO04UsFAZUeYqWOM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1068753039873-okjome2r8qp0f75ki6leqq86je2alcok.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
